@@ -285,7 +285,7 @@
   "dependencies": {
     "7zip-bin": "^5.2.0",
     "@libsql/client": "^0.15.6",
-    "@lobehub/icons": "^4.0.2",
+    "@lobehub/icons": "^6.20.0",
     "@mastra/core": "^0.13.2",
     "@mastra/libsql": "^0.13.2",
     "@mastra/rag": "^1.0.8",
